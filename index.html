@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Loja</title>  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #000; /* parte preta de cima */
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      background-color: #e5e5e5;
+      padding: 40px 20px;
+      border-radius: 10px 10px 0 0;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    .produtos {
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      width: 250px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    .nome {
+      font-weight: bold;
+      margin: 10px 0;
+      color: #444;
+    }
+
+    .preco {
+      color: #2e7d32;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .botao {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      font-weight: bold;
+    }
+
+    .botao:hover {
+      background-color: #256628;
+    }
+  </style></head><body>  <div class="container">
+    <h1>Minha Loja</h1><div class="produtos">
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" alt="Camisa">
+    <div class="nome">Camisa Esportiva</div>
+    <div class="preco">R$ 89,90</div>
+    <button class="botao">Comprar</button>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/743/743922.png" alt="Carrinho de brinquedo">
+    <div class="nome">Videogame</div>
+    <div class="preco">R$ 49,90</div>
+    <button class="botao">Comprar</button>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/861/861512.png" alt="Bola">
+    <div class="nome">Bola de Futebol</div>
+    <div class="preco">R$ 59,90</div>
+    <button class="botao">Comprar</button>
+  </div>
+
+</div>
+
+  </div></body>
+</html>
